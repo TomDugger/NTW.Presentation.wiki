@@ -1,10 +1,6 @@
-# Основной тип используемый для построения шаблонов
-
-*  object Template (get;)
-*  static void Generation(string namespaceNameType, bool contains)
-*  static void Generation(string namespaceNameType, string namespaceNameEnum, bool containsType, bool containsEnum)
-*  static void Generation(string[] namespaceNamesType, string[] namespaceNamesEnum)
-
-### Пример использования
-`public class MyPresentation : Presentation
-{}`
+## Presentation 
+### Namespace (NTW.Presentation)
+Статический класс позволяющий определить для каких типов следует создать Ui.
+Содержит два метода:
+* Generation(Func<Type, bool> TypesCondition, Func<Type, bool> EnumCondition) - создает шаблоны данных для типов удовлетворяющих условие TypesCondition
+* Generation(Func<Type, bool> TypesCondition) - создает провайдеры данных для enum типов
